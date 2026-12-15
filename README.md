@@ -1,0 +1,1 @@
+a color-mixing explorer: RGB light vs. naive paint mixing, side by side
