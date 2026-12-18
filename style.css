@@ -1,0 +1,25 @@
+body {
+    background-color: rgb(255, 183, 197);
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+}
+
+.swatches {
+    width: 150px;
+    height: 150px;
+}
+
+.color-a {
+    background-color: red;
+}
+
+.color-b {
+    background-color: blue;
+}
+
+.additive {
+    background-color: magenta;
+}
