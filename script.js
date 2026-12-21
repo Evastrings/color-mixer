@@ -1,5 +1,3 @@
-console.log("JavaScript is running!");
-
 const swatches = document.querySelectorAll('.swatches')
 const third_swatch = document.querySelectorAll('.swatches')[2]
 const color_a = document.querySelectorAll('.color-a')[0]
@@ -20,17 +18,6 @@ function mixAdd(c1, c2) {
 
     return added_color
 }
-
-console.log(parseRgb("rgb(12, 34, 56)"));
-
-
-
-console.log(mixAdd(parseRgb(color_aStyles), parseRgb(color_bStyles)))
-
-console.log(mixAdd([0, 255, 255], [255,255, 0]))
-
-console.log(mixAdd([200, 100, 0], [100, 100, 0]))
-
 
 
 
@@ -138,3 +125,13 @@ third_swatch.style.backgroundColor = `rgb(${swatch_col.join(',')})`
 //     parseRgb("rgb(0, 255, 255)").every((v, i) => v === [0, 255, 255][i]),
 //     "Channels do not match: test0"
 // );
+
+// console.log(parseRgb("rgb(12, 34, 56)"));
+
+
+
+// console.log(mixAdd(parseRgb(color_aStyles), parseRgb(color_bStyles)))
+
+// console.log(mixAdd([0, 255, 255], [255,255, 0]))
+
+// console.log(mixAdd([200, 100, 0], [100, 100, 0]))
