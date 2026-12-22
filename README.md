@@ -53,5 +53,5 @@ which would result in:
 
 
 ## CUT DOWN FEATURES:
-Pigment mixing model: It needed nodes I haven't mastered yet and ship date mattered more
-Controls to select colors directly in the browser and watch it compute the new colors in realtime: Also needed nodes I haven't mastered yet
+-Pigment mixing model: It needed nodes I haven't mastered yet and ship date mattered more
+-Controls to select colors directly in the browser and watch it compute the new colors in realtime: Also needed nodes I haven't mastered yet
