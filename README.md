@@ -3,8 +3,8 @@ https://evastrings.github.io/color-mixer/
 color-mixer is a fun project that lets you observe light addition of two colors. Example: green + blue = cyan
 
 It adds each color channel together and caps it at 255:
+
 model:
-python prototype, not in this repo
 ```
 min(255, c1 + c2)
 ```
@@ -32,6 +32,7 @@ Open style.css, go to .color-a or .color-b and change the background-color, save
 
 ## FAILURE LOGS:
 **What happened:** I predicted red at 100% confidence for cyan + yellow under the pigment model. My reasoning was that only the shared color would survive and everything else would go to 0. That idea was right, but I picked the wrong shared color: cyan is (0, 255, 255) and yellow is (255, 255, 0), so what they share is green, giving (0, 255, 0). I was lazy to think and answered from a feeling instead of the numbers.
+
 
 **What I do now:** Before predicting, I write both colors as RGB triples and compute the model channel by channel. I run the code to check, and I don't go above 90% confidence on a prediction unless I've named a check that isn't just my own reasoning.
 
